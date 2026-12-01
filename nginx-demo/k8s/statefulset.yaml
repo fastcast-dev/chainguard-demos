@@ -27,7 +27,7 @@ spec:
       containers:
         - name: nginx
           # minor-stream (1.31.x); digest kept current by digestabot (hourly)
-          image: fastcast-dev.self-hosted.io/cgr/nginx:1.31@sha256:ddd832890a1cc30bd0a042440de06162a1f5b31e299380f38dfc2db4630d9dce
+          image: fastcast-dev.self-hosted.io/cgr/nginx:1.31@sha256:e9b462a84d1477cab3e559898e2dd4abe40ab57a98777e33cbcfb20d105927a1
           ports:
             - name: http
               containerPort: 8080
