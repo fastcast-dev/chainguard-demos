@@ -6,7 +6,7 @@
 # The Chainguard tomcat image (via the internal mirror, no auth) is a drop-in
 # replacement for the official image: CATALINA_HOME=/usr/local/tomcat, ships an
 # empty webapps/, runs as uid 65532.
-FROM fastcast-dev.self-hosted.io/cgr/tomcat:10-jdk11@sha256:727a6d7dce28a38de4991f8ddb71e458696e249b16b292dd34d8bc7270736610
+FROM fastcast-dev.self-hosted.io/cgr/tomcat:10-jdk11@sha256:718a94f1ebba95b85b614456483bef268b8102e653cb9eb5442ec7c345ec365d
 
 COPY webapp/ /usr/local/tomcat/webapps/ROOT/
 

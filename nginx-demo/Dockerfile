@@ -6,7 +6,7 @@
 # The Chainguard nginx image (via the internal mirror, no auth) is distroless:
 # no shell, no package manager, runs as the nonroot `nginx` user, and listens
 # on unprivileged 8080.
-FROM fastcast-dev.self-hosted.io/cgr/nginx:1.31@sha256:e9b462a84d1477cab3e559898e2dd4abe40ab57a98777e33cbcfb20d105927a1
+FROM fastcast-dev.self-hosted.io/cgr/nginx:1.31@sha256:a728e9c26139b23a89903c33ef9b6c2fcdd9cbadbee36a12585083442bdf4927
 
 COPY html/ /usr/share/nginx/html/
 
