@@ -28,7 +28,7 @@ spec:
       containers:
         - name: tomcat
           # digest kept current by digestabot (hourly)
-          image: fastcast-dev.self-hosted.io/cgr/tomcat:10-jdk11@sha256:727a6d7dce28a38de4991f8ddb71e458696e249b16b292dd34d8bc7270736610
+          image: fastcast-dev.self-hosted.io/cgr/tomcat:10-jdk11@sha256:ced7d7fa68b70bfc1e2717c68706bc71504a2f439c98e5b1e6f43daade5c7fed
           ports:
             - name: http
               containerPort: 8080
